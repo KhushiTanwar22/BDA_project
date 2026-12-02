@@ -1,0 +1,6 @@
+pandas
+numpy
+matplotlib
+streamlit
+# optional (only for spark_job.py):
+# pyspark
